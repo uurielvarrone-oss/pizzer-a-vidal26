@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzería Vidal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff8f0;
+            color: #333;
+        }
+        header {
+            background-color: #d32f2f;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #d32f2f;
+        }
+        .menu-item {
+            border-bottom: 1px solid #ddd;
+            padding: 10px 0;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .contact-form button {
+            background-color: #d32f2f;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .contact-form button:hover {
+            background-color: #b71c1c;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Pizzería Vidal</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#menu">Menú</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section id="inicio">
+    <h2>Bienvenidos a Pizzería Vidal</h2>
+    <p>Las mejores pizzas de la ciudad, hechas con ingredientes frescos y mucho amor. ¡Disfrutá de nuestras especialidades y acompañanos en cada bocado!</p>
+</section>
+
+<section id="menu">
+    <h2>Menú de Pizzas</h2>
+    <div class="menu-item">
+        <h3>Muzzarella</h3>
+        <p>Clásica y deliciosa pizza de muzzarella con salsa de tomate casera.</p>
+        <p><strong>Precio:</strong> $1500</p>
+    </div>
+    <div class="menu-item">
+        <h3>Napolitana</h3>
+        <p>Con rodajas de tomate, ajo y queso, la favorita de todos.</p>
+        <p><strong>Precio:</strong> $1800</p>
+    </div>
+    <div class="menu-item">
+        <h3>Fugazzeta</h3>
+        <p>Cebolla caramelizada y muzzarella, un clásico argentino.</p>
+        <p><strong>Precio:</strong> $2000</p>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p>Hacé tu pedido o escribinos para más información:</p>
+    <form class="contact-form">
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Email" required>
+        <textarea rows="5" placeholder="Mensaje" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+    <p>Teléfono: 1234-5678</p>
+    <p>Dirección: Calle Falsa 123, Ciudad</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Pizzería Vidal. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
